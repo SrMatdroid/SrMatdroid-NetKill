@@ -30,7 +30,6 @@ The GKI kernel (5.10 on garnet, and any modern stock kernel) ships `CONFIG_NETFI
 - [Full engine (engine.sh)](#full-engine-enginesh)
 - [WebUI (two themes, advanced)](#webui-two-themes-advanced)
 - [Honest limitations](#honest-limitations)
-- [Build](#build)
 - [License](#license)
 
 ## Requirements
@@ -175,20 +174,8 @@ Pressing the **SETTINGS** button (gear icon) opens a modal with three sections:
 ### Modal controls
 
 - **REFRESH**: updates DNS / privacy state instantly.
-- **CLOSE**: closes the modal.
-
-## Honest limitations
-
-- Filtering is **by UID**: if two apps share a uid (`sharedUserId`), they are cut together. That is exactly how Android works at kernel level.
-- Apps under **work profiles** (uid 10xxxxx) do not show in the user-0 `pm list packages -U` output; they can be cut by passing the uid to the engine.
-- If you cut `com.google.android.gms`, GCM/FCM push dies: that is expected.
-- Traffic is blocked by the kernel, not the framework: the app thinks there is no network, which is exactly what is requested.
-- Per-app forced DNS (DNAT on port 53) only redirects queries the app emits with its own uid. On Android 9+ the framework resolver (netd/libnetd_resolv) makes its queries with netd's uid: those queries correspond to the global resolver (use `dns global` for the rest of the system, and `opts dot=1` against app DoT).
-
-## Build
-
-Run `./build.sh` in the repository root to generate `netkill-1.0.0.zip`, ready to flash.
-
+- **CLOSE**: closes the modsl.
+- 
 ## License
 
 GNU General Public License v3.0 — see [LICENSE](LICENSE).
