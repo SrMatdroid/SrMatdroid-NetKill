@@ -54,10 +54,8 @@ netkill/
 ```
 
 ## Installation
-
-1. Build the zip: `./build.sh` → `netkill-1.0.0.zip`.
-2. Flash from your manager (KernelSU → Modules → Install).
-3. Open the **WebUI** on the module card and pick apps.
+1. Flash from your manager (KernelSU → Modules → Install).
+2. Open the **WebUI** on the module card and pick apps.
 
 > **Magisk:** the official Magisk manager has no WebUI of its own; install [WebUIX](https://github.com/lswky/webuix) (implements the `ksu.exec` API) or use the module from KernelSU. Without WebUI you can always control the engine over ADB:
 >
