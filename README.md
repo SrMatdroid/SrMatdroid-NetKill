@@ -29,7 +29,6 @@ The GKI kernel (5.10 on garnet, and any modern stock kernel) ships `CONFIG_NETFI
 - [Extended diagnostics](#extended-diagnostics)
 - [Full engine (engine.sh)](#full-engine-enginesh)
 - [WebUI (two themes, advanced)](#webui-two-themes-advanced)
-- [Honest limitations](#honest-limitations)
 - [License](#license)
 
 ## Requirements
